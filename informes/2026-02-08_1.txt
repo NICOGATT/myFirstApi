@@ -1,0 +1,22 @@
+
+    ====== Informe del sistema ======
+    Fecha : 8/2/2026, 12:42:41
+    Sistema : win32 x64
+    Version : Windows 11 Pro
+
+    MEMORIA : 
+    - Total : 15.92GB
+    - Libre : 3.14 GB
+    - En uso : 80.3%
+
+    CPU : 
+    - Arquitecura : x64
+    - Nucleos : 12
+    - Modelo : Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz
+
+    USUARIO : 
+    - Nombre : Usuario
+    - Directorio : C:\Users\Usuario
+
+    =====================================
+    
